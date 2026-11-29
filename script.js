@@ -7,7 +7,7 @@ async function loadActivities() {
   // The current week's approved release is the source of truth.
   // Do not silently show an obsolete week's Editor's Choice if it fails.
   try {
-    const res = await fetch('/week-2026-11-23-approved.json?v=20261123-release-1', {cache: 'no-store'});
+    const res = await fetch('/week-2026-11-30-approved.json?v=20261130-release-1', {cache: 'no-store'});
     if (!res.ok) throw new Error('Weekly release unavailable: ' + res.status);
     const weekly = await res.json();
     if (!Array.isArray(weekly) || !weekly.length || weekly.some(a => !a.id || !a.seoSlug || !a.startAt || !a.endAt)) throw new Error('Invalid weekly release');
@@ -93,7 +93,7 @@ function formatDate(dateStr) {
   if (!dateStr) return null;
   const d = new Date(dateStr);
   if (isNaN(d)) return null;
-  return d.toLocaleDateString("en-AU", { day: "numeric", month: "short", year: "numeric" });
+  return d.toLocaleDateString("en-AU", { timeZone: "Australia/Sydney", day: "numeric", month: "short", year: "numeric" });
 }
 
 /* ===========================
@@ -190,8 +190,11 @@ function renderCards(list) {
     }
     const thumbStyle = (act.imageUrl && act.imageUrl.trim() !== "") ? `background: #eee` : `background: ${cardGradient(i)}`;
 
-    const dateHtml = act.startDate
-      ? `<span class="tag tag--date">📆 ${formatDate(act.startDate)}${act.endDate ? " - " + formatDate(act.endDate) : ""}</span>`
+    const eventDates = act.dateLabel || (Array.isArray(act.dates) && act.dates.length
+      ? act.dates.map(formatDate).filter(Boolean).join("; ")
+      : act.startDate ? formatDate(act.startDate) + (act.endDate && act.endDate !== act.startDate ? " - " + formatDate(act.endDate) : "") : "");
+    const dateHtml = eventDates
+      ? `<span class="tag tag--date">📆 ${escapeHtml(eventDates)}</span>`
       : "";
 
     const timeHtml = act.time
@@ -224,7 +227,7 @@ function renderCards(list) {
     }
 
     return `
-    <article class="activity-card${act.editorsChoice ? " activity-card--editors-choice" : ""}" onclick="location.href='${act.seoSlug ? `/${act.seoSlug}/` : (act.source || act.website || '#')}'" style="cursor:pointer;">
+    <article class="activity-card${act.editorsChoice ? " activity-card--editors-choice" : ""}" data-activity-id="${escapeHtml(act.id)}" onclick="location.href='${act.seoSlug ? `/${act.seoSlug}/` : (act.source || act.website || '#')}'" style="cursor:pointer;">
       <div class="activity-card__thumb" style="${thumbStyle}">
         ${thumbContent}
         ${featuredBadge}
@@ -281,6 +284,7 @@ function renderCards(list) {
 =========================== */
 function applyFilters() {
   const { age, neighborhood, days } = state;
+  const now = Date.now();
   const dateParts = new Intl.DateTimeFormat('en-AU', {
     timeZone: 'Australia/Sydney', year: 'numeric', month: '2-digit', day: '2-digit'
   }).formatToParts(new Date());
@@ -301,37 +305,59 @@ function applyFilters() {
   };
   const normalizeArea = value => {
     const v = String(value || '').toLowerCase().trim();
-    if (v === 'north shore' || v === 'lower north shore' || v === 'upper north shore') return 'north shore';
     if (v === 'city centre' || v === 'city center') return 'cbd';
     return v;
   };
+  const matchesArea = act => {
+    if (!neighborhood) return true;
+    const selected = normalizeArea(neighborhood);
+    const areas = [act.neighborhood, ...(Array.isArray(act.areas) ? act.areas : [])].map(normalizeArea);
+    if (areas.includes(selected)) return true;
+    if (selected === 'north shore') return areas.some(a => a === 'lower north shore' || a === 'upper north shore');
+    const location = `${act.venue || ''} ${act.address || ''}`.toLowerCase();
+    if (selected === 'darling harbour') return /\bdarling harbour\b/.test(location);
+    if (selected === 'sutherland shire') return /\b(kirrawee|gymea)\b/.test(location);
+    return false;
+  };
   const dayNames = ['Sunday','Monday','Tuesday','Wednesday','Thursday','Friday','Saturday'];
+  const dayForDate = date => dayNames[new Date(date + 'T12:00:00Z').getUTCDay()];
   const activeDays = act => {
+    if (Array.isArray(act.sessions) && act.sessions.length) {
+      return [...new Set(act.sessions
+        .filter(session => !session.endAt || Date.parse(session.endAt) >= now)
+        .map(session => session.date || String(session.startAt || '').slice(0, 10))
+        .filter(date => /^\d{4}-\d{2}-\d{2}$/.test(date))
+        .map(dayForDate))];
+    }
+    if (Array.isArray(act.dates) && act.dates.length) {
+      return [...new Set(act.dates.filter(date => date >= today).map(dayForDate))];
+    }
     if (Array.isArray(act.day) && act.day.length) return act.day;
-    if (!act.startDate) return Array.isArray(act.day) ? act.day : [];
+    if (!act.startDate) return [];
     const start = new Date(act.startDate + 'T12:00:00Z');
     const end = new Date((act.endDate || act.startDate) + 'T12:00:00Z');
-    if (Number.isNaN(start.getTime()) || Number.isNaN(end.getTime())) return act.day || [];
+    if (Number.isNaN(start.getTime()) || Number.isNaN(end.getTime())) return [];
     const span = Math.round((end - start) / 86400000);
-    if (span < 0 || span > 365) return act.day || [];
+    if (span < 0 || span > 365) return [];
     const result = [];
     for (let i = 0; i <= span; i++) {
-      const d = new Date(start.getTime() + i * 86400000);
-      result.push(dayNames[d.getUTCDay()]);
+      const date = new Date(start.getTime() + i * 86400000).toISOString().slice(0, 10);
+      if (date >= today) result.push(dayForDate(date));
     }
     return result;
   };
 
   const filtered = activities.filter(act => {
     if (act.expired) return false;
-    if (act.endAt && Date.now() > Date.parse(act.endAt)) return false;
+    if (act.endAt && now > Date.parse(act.endAt)) return false;
     if (act.endDate && act.endDate < today) return false;
     if (!act.endDate && act.startDate && act.startDate < today) return false;
 
     const ages = Array.isArray(act.age) ? act.age : [act.age];
     const selectedAge = normalizeAge(age);
-    const ageMatch = !age || ages.some(a => normalizeAge(a) === 'all' || normalizeAge(a) === selectedAge);
-    const areaMatch = !neighborhood || normalizeArea(act.neighborhood) === normalizeArea(neighborhood);
+    const familyEvent = act.familyAgeGuidance === true || ages.some(a => String(a).toLowerCase() === 'families');
+    const ageMatch = !age || familyEvent || ages.some(a => normalizeAge(a) === 'all' || normalizeAge(a) === selectedAge);
+    const areaMatch = matchesArea(act);
     const dayMatch = days.length === 0 || days.some(d => activeDays(act).includes(d));
     return ageMatch && areaMatch && dayMatch;
   });
