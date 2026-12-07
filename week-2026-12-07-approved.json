@@ -87,7 +87,7 @@
     "extraImages": [],
     "time": "10am–3pm",
     "editorsChoice": true,
-    "ecOrder": 1,
+    "ecOrder": 3,
     "editorialPriority": 1,
     "editorialGroup": "strongest",
     "isRecurring": false,
@@ -198,7 +198,7 @@
     "extraImages": [],
     "time": "9am–2pm",
     "editorsChoice": true,
-    "ecOrder": 2,
+    "ecOrder": 4,
     "editorialPriority": 2,
     "editorialGroup": "strongest",
     "isRecurring": false,
@@ -313,7 +313,7 @@
     "extraImages": [],
     "time": "Music 8.30pm; show 8.40pm; fireworks 9–9.10pm",
     "editorsChoice": true,
-    "ecOrder": 3,
+    "ecOrder": 5,
     "editorialPriority": 3,
     "editorialGroup": "strongest",
     "isRecurring": false,
@@ -455,7 +455,7 @@
     "extraImages": [],
     "time": "4pm–10.30pm daily",
     "editorsChoice": true,
-    "ecOrder": 4,
+    "ecOrder": 6,
     "editorialPriority": 4,
     "editorialGroup": "strongest",
     "isRecurring": false,
@@ -563,7 +563,7 @@
     "extraImages": [],
     "time": "3–9.30pm; community performances from 5pm; main carols 7–9pm; fireworks 9pm",
     "editorsChoice": true,
-    "ecOrder": 5,
+    "ecOrder": 7,
     "editorialPriority": 5,
     "editorialGroup": "strongest",
     "isRecurring": false,
@@ -614,7 +614,7 @@
     "editorialGroup": "strongest",
     "editorialPriority": 6,
     "editorsChoice": true,
-    "ecOrder": 6,
+    "ecOrder": 8,
     "isRecurring": false,
     "seoSlug": "la-perouse-carols-by-the-sea-2026-12-11",
     "description": "Christmas music by the water, Black Santa and activities for children bring the community together at Yarra Bay House.",
@@ -2843,5 +2843,596 @@
     "bookingRequired": false,
     "approvedAt": "2026-12-07T20:42:07+11:00",
     "publishAt": "2026-12-07T20:42:07+11:00"
+  },
+  {
+    "releaseWeek": "2026-12-07",
+    "neighborhood": "Eastern Suburbs",
+    "status": "published",
+    "approved": true,
+    "editorsChoice": false,
+    "isFeatured": false,
+    "ecOrder": null,
+    "isOnline": false,
+    "expired": false,
+    "seoIndex": true,
+    "cost": "Free",
+    "bookingUrl": "",
+    "bookingRequired": false,
+    "extraImages": [],
+    "lastVerifiedAt": "2026-12-07T21:22:01+11:00",
+    "imageType": "organiser_listing_image",
+    "imageVerifiedFromSource": true,
+    "imageFit": "cover",
+    "id": "LD-20261207-25",
+    "reviewId": "LD25",
+    "title": "Carols by the Sea – Bondi",
+    "venue": "Bondi Park, Dolphin Court",
+    "address": "Dolphin Court, Bondi Park, Bondi Beach NSW 2026",
+    "suburb": "Bondi Beach",
+    "source": "https://www.waverley.nsw.gov.au/pavilion/whats-on/carols-sea",
+    "organiser": "Waverley Council",
+    "category": "Christmas carols",
+    "editorialGroup": "Strongest",
+    "editorialPriority": 1,
+    "isRecurring": false,
+    "seoSlug": "carols-by-the-sea-bondi-2026-12-09",
+    "dates": [
+      "2026-12-09"
+    ],
+    "startDate": "2026-12-09",
+    "endDate": "2026-12-09",
+    "startAt": "2026-12-09T17:00:00+11:00",
+    "endAt": "2026-12-09T21:00:00+11:00",
+    "endAtEstimated": false,
+    "dateLabel": "Wed 9 Dec 2026",
+    "day": [
+      "Wednesday"
+    ],
+    "time": "5pm–9pm",
+    "age": [
+      "All Ages"
+    ],
+    "ageGuidance": "All ages; children and families, as stated by the organiser",
+    "familyAgeGuidance": true,
+    "costLabel": "Free entry and children’s face painting; food and ice cream cost extra",
+    "bookingStatus": "Open public event; no visitor ticket or registration requirement is advertised.",
+    "description": "Sing along by Bondi Beach with local school performers, Bondi Brass and soprano Kirsten Busby, plus free face painting for children.",
+    "aboutParagraphs": [
+      "Bondi’s seaside carols bring local children and professional musicians together for a festive evening. Bondi Beach Public School and the School of Arts Academy of Dance join the programme, followed by Bondi Brass and soprano Kirsten Busby. Eve Wheeler hosts and performs.",
+      "Children can have their faces painted free, and the organiser hints at a possible Santa visit. The WAYS sausage sizzle raises funds for youth services; ice cream is available to buy."
+    ],
+    "highlights": [
+      "Community and professional performances beside Bondi Beach",
+      "Free face painting for children",
+      "Familiar Christmas songs to sing together"
+    ],
+    "goodToKnow": [
+      "Alcohol and glass are not permitted.",
+      "Prams cannot be left near the stage; no dedicated pram parking is provided.",
+      "Severe weather may cause cancellation; council social channels carry updates."
+    ],
+    "planning": [
+      "Wednesday 9 December, 5pm–9pm at Bondi Park, Dolphin Court.",
+      "Bring a picnic rug. Council recommends public transport because large crowds are expected. Accessible toilets are available."
+    ],
+    "sourceLinks": [
+      {
+        "title": "Waverley December programme, including Dolphin Court location",
+        "url": "https://www.waverley.nsw.gov.au/top/news_and_media/council_news/all/2026/whats_on_in_waverley_in_december"
+      }
+    ],
+    "imageUrl": "/images/events/2026-12-07/carols-by-the-sea-bondi-2026-12-09.webp",
+    "imageOriginalUrl": "https://www.waverley.nsw.gov.au/sites/default/files/2026-12/Carols_By_The_Sea_Edit_.webp",
+    "imageCredit": "Waverley Council, original image from the current Carols By The Sea event page; photographer not named.",
+    "imageAlt": "Santa sings for a crowd at Carols by the Sea.",
+    "website": "https://www.waverley.nsw.gov.au/pavilion/whats-on/carols-sea",
+    "imageSourceUrl": "https://www.waverley.nsw.gov.au/pavilion/whats-on/carols-sea",
+    "imageSource": "https://www.waverley.nsw.gov.au/pavilion/whats-on/carols-sea",
+    "seoTitle": "Carols by the Sea – Bondi | Little Discoveries",
+    "seoDescription": "Sing along by Bondi Beach with local school performers, Bondi Brass and soprano Kirsten Busby, plus free face painting for children.",
+    "tags": [
+      "Christmas carols",
+      "family"
+    ],
+    "longDescription": "Bondi’s seaside carols bring local children and professional musicians together for a festive evening. Bondi Beach Public School and the School of Arts Academy of Dance join the programme, followed by Bondi Brass and soprano Kirsten Busby. Eve Wheeler hosts and performs.\n\nChildren can have their faces painted free, and the organiser hints at a possible Santa visit. The WAYS sausage sizzle raises funds for youth services; ice cream is available to buy.",
+    "about": "Bondi’s seaside carols bring local children and professional musicians together for a festive evening. Bondi Beach Public School and the School of Arts Academy of Dance join the programme, followed by Bondi Brass and soprano Kirsten Busby. Eve Wheeler hosts and performs.\n\nChildren can have their faces painted free, and the organiser hints at a possible Santa visit. The WAYS sausage sizzle raises funds for youth services; ice cream is available to buy.",
+    "sessions": [
+      {
+        "date": "2026-12-09",
+        "startAt": "2026-12-09T17:00:00+11:00",
+        "endAt": "2026-12-09T21:00:00+11:00",
+        "time": "5pm–9pm",
+        "venue": "Bondi Park, Dolphin Court",
+        "address": "Dolphin Court, Bondi Park, Bondi Beach NSW 2026",
+        "sourceUrl": "https://www.waverley.nsw.gov.au/pavilion/whats-on/carols-sea",
+        "endAtEstimated": false
+      }
+    ],
+    "imageSha256": "956c3d133421093e444e7cd1c9e01af7e7dd15eea9e0a5ef8fbb391d9986a590",
+    "imageVerifiedAt": "2026-12-07T21:22:01+11:00",
+    "imageWidth": 1379,
+    "imageHeight": 652,
+    "approvedAt": "2026-12-07T21:29:03+11:00",
+    "publishAt": "2026-12-07T21:29:03+11:00"
+  },
+  {
+    "releaseWeek": "2026-12-07",
+    "neighborhood": "Eastern Suburbs",
+    "status": "published",
+    "approved": true,
+    "editorsChoice": false,
+    "isFeatured": false,
+    "ecOrder": null,
+    "isOnline": false,
+    "expired": false,
+    "seoIndex": true,
+    "cost": "Free",
+    "bookingUrl": "",
+    "bookingRequired": false,
+    "extraImages": [],
+    "lastVerifiedAt": "2026-12-07T21:22:01+11:00",
+    "imageType": "organiser_listing_image",
+    "imageVerifiedFromSource": true,
+    "imageFit": "cover",
+    "id": "LD-20261207-26",
+    "reviewId": "LD26",
+    "title": "WonderLab at Double Bay Library",
+    "venue": "Woollahra Library at Double Bay",
+    "address": "Level 1, 451 New South Head Road, Double Bay NSW 2028",
+    "suburb": "Double Bay",
+    "source": "https://www.woollahra.nsw.gov.au/Events/WonderLab",
+    "organiser": "Woollahra Libraries",
+    "category": "Science / STEM",
+    "editorialGroup": "Strongest",
+    "editorialPriority": 2,
+    "isRecurring": true,
+    "seoSlug": "wonderlab-double-bay-2026-12-12",
+    "dates": [
+      "2026-12-12"
+    ],
+    "startDate": "2026-12-12",
+    "endDate": "2026-12-12",
+    "startAt": "2026-12-12T11:30:00+11:00",
+    "endAt": "2026-12-12T15:30:00+11:00",
+    "endAtEstimated": false,
+    "dateLabel": "Sat 12 Dec 2026",
+    "day": [
+      "Saturday"
+    ],
+    "time": "11:30am–3:30pm; drop-in entry every 30 minutes",
+    "age": [
+      "All Ages"
+    ],
+    "ageGuidance": "All ages; council tags children aged 0–5, children aged 5–12 and youth",
+    "familyAgeGuidance": true,
+    "costLabel": "Free",
+    "bookingStatus": "Drop in and sign in on arrival. Entry begins every 30 minutes, with a maximum of 25 people per session.",
+    "description": "Explore more than 30 science experiments, meet a scientist and try building challenges at this free Double Bay library session.",
+    "aboutParagraphs": [
+      "WonderLab turns the library into a place to test ideas through experiments with light, sound, electromagnetism, forces, puzzles and illusions. Science educator Parker McLean curates the interactive programme.",
+      "Visitors can meet a scientist and take part in activities linked to their research. The Tinkering Activity Station offers open-ended construction challenges using materials such as KAPLA blocks."
+    ],
+    "highlights": [
+      "More than 30 experiments and demonstrations",
+      "Activities connected to a scientist’s research",
+      "Open-ended building at the Tinkering Activity Station"
+    ],
+    "goodToKnow": [
+      "All ages are welcome.",
+      "Entry is limited to 25 people per session; attendance is subject to space.",
+      "The December session is listed for 11:30am–3:30pm."
+    ],
+    "planning": [
+      "Saturday 12 December at Woollahra Library at Double Bay, Level 1, 451 New South Head Road.",
+      "Sign in on arrival for the drop-in experience; entry times begin every 30 minutes."
+    ],
+    "sourceLinks": [
+      {
+        "title": "Woollahra December–January programme",
+        "url": "https://www.woollahra.nsw.gov.au/files/assets/public/v/1/events/documents/whatsonwoollahra_booklet_december-january.pdf#page=8"
+      }
+    ],
+    "imageUrl": "/images/events/2026-12-07/wonderlab-double-bay-2026-12-12.png",
+    "imageOriginalUrl": "https://www.woollahra.nsw.gov.au/files/assets/public/v/1/library/images/wonderlab-althero-1.png?w=1200",
+    "imageCredit": "Woollahra Municipal Council, original WonderLab programme image on the current event page; photographer not named.",
+    "imageAlt": "A science demonstrator creates large iridescent soap bubbles at WonderLab in Woollahra Library.",
+    "website": "https://www.woollahra.nsw.gov.au/Events/WonderLab",
+    "imageSourceUrl": "https://www.woollahra.nsw.gov.au/Events/WonderLab",
+    "imageSource": "https://www.woollahra.nsw.gov.au/Events/WonderLab",
+    "seoTitle": "WonderLab at Double Bay Library | Little Discoveries",
+    "seoDescription": "Explore more than 30 science experiments, meet a scientist and try building challenges at this free Double Bay library session.",
+    "tags": [
+      "Science / STEM",
+      "family"
+    ],
+    "longDescription": "WonderLab turns the library into a place to test ideas through experiments with light, sound, electromagnetism, forces, puzzles and illusions. Science educator Parker McLean curates the interactive programme.\n\nVisitors can meet a scientist and take part in activities linked to their research. The Tinkering Activity Station offers open-ended construction challenges using materials such as KAPLA blocks.",
+    "about": "WonderLab turns the library into a place to test ideas through experiments with light, sound, electromagnetism, forces, puzzles and illusions. Science educator Parker McLean curates the interactive programme.\n\nVisitors can meet a scientist and take part in activities linked to their research. The Tinkering Activity Station offers open-ended construction challenges using materials such as KAPLA blocks.",
+    "sessions": [
+      {
+        "date": "2026-12-12",
+        "startAt": "2026-12-12T11:30:00+11:00",
+        "endAt": "2026-12-12T15:30:00+11:00",
+        "time": "11:30am–3:30pm; drop-in entry every 30 minutes",
+        "venue": "Woollahra Library at Double Bay",
+        "address": "Level 1, 451 New South Head Road, Double Bay NSW 2028",
+        "sourceUrl": "https://www.woollahra.nsw.gov.au/Events/WonderLab",
+        "endAtEstimated": false
+      }
+    ],
+    "imageSha256": "d7bcba236b78639331ae832944d37a4bf0aad5a2da2b5257f33fec77ff161349",
+    "imageVerifiedAt": "2026-12-07T21:22:01+11:00",
+    "imageWidth": 2160,
+    "imageHeight": 1080,
+    "approvedAt": "2026-12-07T21:29:03+11:00",
+    "publishAt": "2026-12-07T21:29:03+11:00"
+  },
+  {
+    "releaseWeek": "2026-12-07",
+    "neighborhood": "Eastern Suburbs",
+    "status": "published",
+    "approved": true,
+    "editorsChoice": false,
+    "isFeatured": false,
+    "ecOrder": null,
+    "isOnline": false,
+    "expired": false,
+    "seoIndex": true,
+    "cost": "Free",
+    "bookingUrl": "",
+    "bookingRequired": false,
+    "extraImages": [],
+    "lastVerifiedAt": "2026-12-07T21:22:01+11:00",
+    "imageType": "organiser_listing_image",
+    "imageVerifiedFromSource": true,
+    "imageFit": "cover",
+    "id": "LD-20261207-27",
+    "reviewId": "LD27",
+    "title": "Festive Fun at the Boot Factory",
+    "venue": "The Boot Factory",
+    "address": "33 Spring Street, Bondi Junction NSW 2022",
+    "suburb": "Bondi Junction",
+    "source": "https://www.waverley.nsw.gov.au/whats-on/festive-fun-boot-factory",
+    "organiser": "Waverley Council",
+    "category": "Christmas / Arts & Crafts",
+    "editorialGroup": "Strongest",
+    "editorialPriority": 3,
+    "isRecurring": false,
+    "seoSlug": "festive-fun-boot-factory-2026-12-12",
+    "dates": [
+      "2026-12-12"
+    ],
+    "startDate": "2026-12-12",
+    "endDate": "2026-12-12",
+    "startAt": "2026-12-12T10:00:00+11:00",
+    "endAt": "2026-12-12T19:00:00+11:00",
+    "endAtEstimated": false,
+    "dateLabel": "Sat 12 Dec 2026",
+    "day": [
+      "Saturday"
+    ],
+    "time": "10am–7pm overall; family crafts and performers 1pm–3pm; free dance workshop 3pm–5pm",
+    "age": [
+      "Families"
+    ],
+    "ageGuidance": "Children and families; organiser describes activities for young and old, with no numerical age restriction",
+    "familyAgeGuidance": true,
+    "costLabel": "Free entry; most activities free. Optional pickling workshop $35; morning wreath-workshop price not stated.",
+    "bookingStatus": "No general admission booking is advertised for the afternoon family programme. The optional 5pm–7pm pickling workshop requires a separate booking.",
+    "description": "Make festive crafts, meet roving elves and hear the choir, then join a free dance workshop at The Boot Factory.",
+    "aboutParagraphs": [
+      "The Boot Factory’s afternoon programme combines hands-on Christmas making with live music and playful performers. From 1pm–3pm, children can make a light-up snowman, a rocking reindeer or a personalised bauble, or visit the colouring station.",
+      "The NCE Ladies Choir performs carols while the Hot Air Elves bring roving circus tricks. From 3pm–5pm, Feel Free Dance leads a free Latin dance workshop followed by social dancing in the courtyard."
+    ],
+    "highlights": [
+      "Snowman, reindeer and bauble craft activities, 1pm–3pm",
+      "Choir performances and roving elves, 1pm–3pm",
+      "Free dance workshop and courtyard dancing, 3pm–5pm"
+    ],
+    "goodToKnow": [
+      "Accessible toilets and step-free access are available.",
+      "The 5pm–7pm pickling workshop costs $35 and requires booking.",
+      "The 10am–noon native wreath workshop has no published price on the main event page and is outside this free afternoon recommendation."
+    ],
+    "planning": [
+      "Saturday 12 December at 33 Spring Street, Bondi Junction.",
+      "For the family activities, arrive between 1pm and 3pm; the free dance session follows at 3pm."
+    ],
+    "sourceLinks": [
+      {
+        "title": "Optional paid pickling workshop, separate booking",
+        "url": "https://events.humanitix.com/festive-pickling-workshop"
+      }
+    ],
+    "imageUrl": "/images/events/2026-12-07/festive-fun-boot-factory-2026-12-12.webp",
+    "imageOriginalUrl": "https://www.waverley.nsw.gov.au/sites/default/files/2026-12/Elves_2.webp",
+    "imageCredit": "Waverley Council, original event-page image of festive elves at The Boot Factory; photographer not named.",
+    "imageAlt": "Elves celebrate Christmas at The Boot Factory.",
+    "website": "https://www.waverley.nsw.gov.au/whats-on/festive-fun-boot-factory",
+    "imageSourceUrl": "https://www.waverley.nsw.gov.au/whats-on/festive-fun-boot-factory",
+    "imageSource": "https://www.waverley.nsw.gov.au/whats-on/festive-fun-boot-factory",
+    "seoTitle": "Festive Fun at the Boot Factory | Little Discoveries",
+    "seoDescription": "Make festive crafts, meet roving elves and hear the choir, then join a free dance workshop at The Boot Factory.",
+    "tags": [
+      "Christmas / Arts & Crafts",
+      "family"
+    ],
+    "longDescription": "The Boot Factory’s afternoon programme combines hands-on Christmas making with live music and playful performers. From 1pm–3pm, children can make a light-up snowman, a rocking reindeer or a personalised bauble, or visit the colouring station.\n\nThe NCE Ladies Choir performs carols while the Hot Air Elves bring roving circus tricks. From 3pm–5pm, Feel Free Dance leads a free Latin dance workshop followed by social dancing in the courtyard.",
+    "about": "The Boot Factory’s afternoon programme combines hands-on Christmas making with live music and playful performers. From 1pm–3pm, children can make a light-up snowman, a rocking reindeer or a personalised bauble, or visit the colouring station.\n\nThe NCE Ladies Choir performs carols while the Hot Air Elves bring roving circus tricks. From 3pm–5pm, Feel Free Dance leads a free Latin dance workshop followed by social dancing in the courtyard.",
+    "sessions": [
+      {
+        "date": "2026-12-12",
+        "startAt": "2026-12-12T10:00:00+11:00",
+        "endAt": "2026-12-12T19:00:00+11:00",
+        "time": "10am–7pm overall; family crafts and performers 1pm–3pm; free dance workshop 3pm–5pm",
+        "venue": "The Boot Factory",
+        "address": "33 Spring Street, Bondi Junction NSW 2022",
+        "sourceUrl": "https://www.waverley.nsw.gov.au/whats-on/festive-fun-boot-factory",
+        "endAtEstimated": false
+      }
+    ],
+    "imageSha256": "7487576a5df39c31980999849c6713d60977002913667ba069c0ea67ab5cf1a4",
+    "imageVerifiedAt": "2026-12-07T21:22:01+11:00",
+    "imageWidth": 2600,
+    "imageHeight": 1950,
+    "approvedAt": "2026-12-07T21:29:03+11:00",
+    "publishAt": "2026-12-07T21:29:03+11:00"
+  },
+  {
+    "releaseWeek": "2026-12-07",
+    "neighborhood": "South Sydney",
+    "status": "published",
+    "approved": true,
+    "editorsChoice": true,
+    "isFeatured": true,
+    "ecOrder": 1,
+    "editorialPriority": 1,
+    "editorialGroup": "Editor’s Choice",
+    "isOnline": false,
+    "expired": false,
+    "seoIndex": true,
+    "cost": "Free",
+    "bookingUrl": "",
+    "bookingRequired": false,
+    "extraImages": [],
+    "lastVerifiedAt": "2026-12-07T21:27:13+11:00",
+    "imageType": "organiser_listing_image",
+    "imageVerifiedFromSource": true,
+    "imageFit": "cover",
+    "approvedAt": "2026-12-07T21:29:03+11:00",
+    "id": "LD-20261207-28",
+    "reviewId": "LD28",
+    "title": "Alexandria Christmas Concert",
+    "venue": "Alexandria Park",
+    "address": "Buckland Street, Alexandria NSW 2015",
+    "suburb": "Alexandria",
+    "source": "https://whatson.cityofsydney.nsw.gov.au/events/alexandria-christmas-concert",
+    "organiser": "City of Sydney",
+    "category": "Christmas concerts",
+    "isRecurring": false,
+    "seoSlug": "alexandria-christmas-concert-2026-12-13",
+    "dates": [
+      "2026-12-13"
+    ],
+    "startDate": "2026-12-13",
+    "endDate": "2026-12-13",
+    "startAt": "2026-12-13T17:30:00+11:00",
+    "endAt": "2026-12-13T20:30:00+11:00",
+    "endAtEstimated": false,
+    "dateLabel": "Sun 13 Dec 2026",
+    "day": [
+      "Sunday"
+    ],
+    "time": "5:30pm–8:30pm",
+    "age": [
+      "All Ages"
+    ],
+    "ageGuidance": "All ages; the organiser describes this as a family-friendly concert for everyone.",
+    "familyAgeGuidance": true,
+    "costLabel": "Free concert, circus activities, craft and games. Optional Santa photos involve a $5 charity donation; face painting is for a donation. Food and drinks cost extra.",
+    "bookingStatus": "Open public concert; no visitor ticket or registration requirement is advertised.",
+    "description": "A free family Christmas concert with The Mik Maks, Monski Mouse, Santa, circus activities, craft and games in Alexandria Park.",
+    "aboutParagraphs": [
+      "Alexandria Park hosts a free evening of live music and activities for families, with DJ Sheba Williams presenting the show. Lucas Proudfoot, The Mik Maks and Monski Mouse join Sharnee Fenwick and Brown Sugar, with Christmas favourites, popular songs and a Santa finale.",
+      "Beyond the stage, children can practise juggling and balancing at the Circus Drop Zone, make Christmas crafts and play table tennis or giant Jenga. Bring your own picnic or buy dinner from the food trucks. Santa photos and face painting support Variety through donations."
+    ],
+    "about": "Alexandria Park hosts a free evening of live music and activities for families, with DJ Sheba Williams presenting the show. Lucas Proudfoot, The Mik Maks and Monski Mouse join Sharnee Fenwick and Brown Sugar, with Christmas favourites, popular songs and a Santa finale.\n\nBeyond the stage, children can practise juggling and balancing at the Circus Drop Zone, make Christmas crafts and play table tennis or giant Jenga. Bring your own picnic or buy dinner from the food trucks. Santa photos and face painting support Variety through donations.",
+    "longDescription": "Alexandria Park hosts a free evening of live music and activities for families, with DJ Sheba Williams presenting the show. Lucas Proudfoot, The Mik Maks and Monski Mouse join Sharnee Fenwick and Brown Sugar, with Christmas favourites, popular songs and a Santa finale.\n\nBeyond the stage, children can practise juggling and balancing at the Circus Drop Zone, make Christmas crafts and play table tennis or giant Jenga. Bring your own picnic or buy dinner from the food trucks. Santa photos and face painting support Variety through donations.",
+    "highlights": [
+      "Children’s favourites The Mik Maks and Monski Mouse on stage",
+      "Free Circus Drop Zone, Christmas craft and outdoor games",
+      "Santa arrives at the opening and returns for the 8:25pm finale"
+    ],
+    "goodToKnow": [
+      "Pets and alcohol are not permitted.",
+      "Bring a picnic rug and arrive early for a place on the grass. You can bring your own food and drinks.",
+      "Santa photos run 5:45pm–8pm and involve a $5 charity donation.",
+      "A quiet space, live captions, accessible toilets and an accessible pick-up and drop-off area are provided."
+    ],
+    "planning": [
+      "Sunday 13 December, 5:30pm–8:30pm at Alexandria Park, Buckland Street.",
+      "Waterloo Metro is about 350 metres from the park; Redfern station is about 700 metres away. Bicycle parking is available; nearby car parking is limited.",
+      "The accessible pick-up and drop-off point is on Buckland Street. Download the organiser’s map or visual story to plan your visit."
+    ],
+    "programme": [
+      {
+        "time": "5:30pm–5:50pm",
+        "activity": "Welcome to Country, Santa’s arrival and official welcome"
+      },
+      {
+        "time": "5:50pm–6:10pm",
+        "activity": "Lucas Proudfoot"
+      },
+      {
+        "time": "6:15pm–6:35pm",
+        "activity": "The Mik Maks"
+      },
+      {
+        "time": "6:45pm–7:15pm",
+        "activity": "Monski Mouse"
+      },
+      {
+        "time": "7:15pm–7:35pm",
+        "activity": "Sharnee Fenwick"
+      },
+      {
+        "time": "7:40pm–8:25pm",
+        "activity": "Brown Sugar"
+      },
+      {
+        "time": "8:25pm–8:30pm",
+        "activity": "Santa and his band: Christmas finale"
+      }
+    ],
+    "sourceLinks": [
+      {
+        "title": "City of Sydney event map",
+        "url": "https://www.cityofsydney.nsw.gov.au/-/media/corporate/files/general/sydney-christmas/2026-maps/48707-fa2-xmas-christmas-concerts-a1-alexandria.pdf?download=true"
+      },
+      {
+        "title": "City of Sydney visual story and access guide",
+        "url": "https://www.cityofsydney.nsw.gov.au/-/media/corporate/files/general/sydney-christmas/2026-visual-story/alexandria-concert-visual-story.pdf?download=true"
+      }
+    ],
+    "imageUrl": "/images/events/2026-12-07/alexandria-christmas-concert-2026-12-13.webp",
+    "imageOriginalUrl": "https://whatson.cityofsydney.nsw.gov.au/api/v1/events/events/7771/images/featured-fd4n28.webp",
+    "imageCredit": "City of Sydney, original featured image from the official Alexandria Christmas Concert listing; photographer not named.",
+    "imageAlt": "A band performs on a brightly lit Christmas concert stage as families watch from the park.",
+    "imageWidth": 1017,
+    "imageHeight": 732,
+    "imageSha256": "943b179e617260ad83388ac1e4ac6a3166fe23a80ff40b792e99710853dff03f",
+    "imageVerifiedAt": "2026-12-07T21:27:13+11:00",
+    "website": "https://whatson.cityofsydney.nsw.gov.au/events/alexandria-christmas-concert",
+    "imageSourceUrl": "https://whatson.cityofsydney.nsw.gov.au/events/alexandria-christmas-concert",
+    "imageSource": "https://whatson.cityofsydney.nsw.gov.au/events/alexandria-christmas-concert",
+    "seoTitle": "Alexandria Christmas Concert | Little Discoveries",
+    "seoDescription": "Free family Christmas concert at Alexandria Park on Sunday 13 December 2026, 5:30pm–8:30pm, with live music, circus, craft and Santa.",
+    "tags": [
+      "Christmas",
+      "live music",
+      "family",
+      "craft",
+      "circus",
+      "Editor’s Choice"
+    ],
+    "sessions": [
+      {
+        "date": "2026-12-13",
+        "startAt": "2026-12-13T17:30:00+11:00",
+        "endAt": "2026-12-13T20:30:00+11:00",
+        "time": "5:30pm–8:30pm",
+        "venue": "Alexandria Park",
+        "address": "Buckland Street, Alexandria NSW 2015",
+        "sourceUrl": "https://whatson.cityofsydney.nsw.gov.au/events/alexandria-christmas-concert",
+        "endAtEstimated": false
+      }
+    ],
+    "publishAt": "2026-12-07T21:29:03+11:00"
+  },
+  {
+    "id": "LD-20261207-29",
+    "reviewId": "LD29",
+    "title": "Surry Hills Christmas Fair",
+    "venue": "Crown Street, between Cleveland and Foveaux streets",
+    "address": "Crown Street, between Cleveland Street and Foveaux Street, Surry Hills NSW 2010",
+    "suburb": "Surry Hills",
+    "neighborhood": "CBD",
+    "source": "https://whatson.cityofsydney.nsw.gov.au/events/surry-hills-christmas-fair",
+    "website": "https://whatson.cityofsydney.nsw.gov.au/events/surry-hills-christmas-fair",
+    "organiser": "City of Sydney",
+    "category": "Christmas / Festivals",
+    "releaseWeek": "2026-12-07",
+    "dates": [
+      "2026-12-12"
+    ],
+    "startDate": "2026-12-12",
+    "endDate": "2026-12-12",
+    "startAt": "2026-12-12T12:00:00+11:00",
+    "endAt": "2026-12-12T22:00:00+11:00",
+    "endAtEstimated": false,
+    "dateLabel": "Sat 12 Dec 2026",
+    "day": [
+      "Saturday"
+    ],
+    "time": "Noon–10pm; Santa’s sleigh ride 2pm",
+    "age": [
+      "Families"
+    ],
+    "ageGuidance": "Children and families; no numerical age restriction stated",
+    "familyAgeGuidance": true,
+    "cost": "Free",
+    "costLabel": "Free entry and entertainment; Santa photos $5 donation; hat craft requests a donation; food and shopping extra",
+    "bookingRequired": false,
+    "bookingUrl": "",
+    "bookingStatus": "Open street fair; no general admission ticket or advance visitor registration is advertised.",
+    "description": "Crown Street becomes a festive pedestrian precinct with children’s performers, Santa’s sleigh ride, markets and an outdoor screening of The Grinch.",
+    "aboutParagraphs": [
+      "Explore a traffic-free Crown Street with performances and activities spread across Collins Street Reserve, Tudor Street Reserve and Shannon Reserve. The family programme includes The Mik Maks at 1:30pm and Lucas Proudfoot at 2:30pm, followed by choir performances and more live entertainment.",
+      "Santa’s sleigh travels from Cleveland Street along Crown Street from 2pm, finishing at the Christmas tree in Collins Street Reserve. Later, families can join games and karaoke at Shannon Reserve before The Grinch screens outdoors from 7pm–8:30pm."
+    ],
+    "highlights": [
+      "The Mik Maks at 1:30pm and Lucas Proudfoot at 2:30pm",
+      "Santa’s sleigh ride along Crown Street from 2pm",
+      "Circus, bubbles, music and market stalls",
+      "Outdoor screening of The Grinch, 7pm–8:30pm"
+    ],
+    "goodToKnow": [
+      "Santa photos run 2:30pm–8:30pm at Shannon Reserve for a $5 donation.",
+      "Christmas hat decorating requests a donation to Variety.",
+      "A quiet space, accessible toilets, guest assistance and live movie captioning are provided."
+    ],
+    "planning": [
+      "Saturday 12 December, noon–10pm, on Crown Street between Cleveland and Foveaux streets.",
+      "Central is the nearest train and metro station; Surry Hills light rail stops on Devonshire Street."
+    ],
+    "sourceLinks": [],
+    "editorialGroup": "Editor’s Choice",
+    "editorialPriority": 2,
+    "editorsChoice": true,
+    "isFeatured": true,
+    "ecOrder": 2,
+    "isRecurring": false,
+    "isOnline": false,
+    "expired": false,
+    "seoIndex": true,
+    "seoSlug": "surry-hills-christmas-fair-2026-12-12",
+    "seoTitle": "Surry Hills Christmas Fair | Little Discoveries",
+    "tags": [
+      "Christmas / Festivals",
+      "family"
+    ],
+    "imageUrl": "/images/events/2026-12-07/surry-hills-christmas-fair-2026-12-12.webp",
+    "imageOriginalUrl": "https://whatson.cityofsydney.nsw.gov.au/api/v1/events/events/7213/images/featured-wu9bem.webp",
+    "imageSourceUrl": "https://whatson.cityofsydney.nsw.gov.au/events/surry-hills-christmas-fair",
+    "imageSource": "https://whatson.cityofsydney.nsw.gov.au/events/surry-hills-christmas-fair",
+    "imageType": "organiser_listing_image",
+    "imageCredit": "City of Sydney, original image supplied on the Surry Hills Christmas Fair event page; photographer not named.",
+    "imageAlt": "Festive elves wave beside Santa and his sleigh on a Surry Hills street.",
+    "imageFit": "cover",
+    "imageWidth": 1017,
+    "imageHeight": 732,
+    "imageSha256": "e23755429d9d3b54bfd5030c35b97c7d47ab83aa6f7e11134ca8316f7ddd4086",
+    "imageVerifiedFromSource": true,
+    "imageVerifiedAt": "2026-12-07T21:26:33+11:00",
+    "extraImages": [],
+    "status": "published",
+    "approved": true,
+    "approvedAt": "2026-12-07T21:29:03+11:00",
+    "lastVerifiedAt": "2026-12-07T21:26:33+11:00",
+    "longDescription": "Explore a traffic-free Crown Street with performances and activities spread across Collins Street Reserve, Tudor Street Reserve and Shannon Reserve. The family programme includes The Mik Maks at 1:30pm and Lucas Proudfoot at 2:30pm, followed by choir performances and more live entertainment.\n\nSanta’s sleigh travels from Cleveland Street along Crown Street from 2pm, finishing at the Christmas tree in Collins Street Reserve. Later, families can join games and karaoke at Shannon Reserve before The Grinch screens outdoors from 7pm–8:30pm.",
+    "about": "Explore a traffic-free Crown Street with performances and activities spread across Collins Street Reserve, Tudor Street Reserve and Shannon Reserve. The family programme includes The Mik Maks at 1:30pm and Lucas Proudfoot at 2:30pm, followed by choir performances and more live entertainment.\n\nSanta’s sleigh travels from Cleveland Street along Crown Street from 2pm, finishing at the Christmas tree in Collins Street Reserve. Later, families can join games and karaoke at Shannon Reserve before The Grinch screens outdoors from 7pm–8:30pm.",
+    "seoDescription": "Crown Street becomes a festive pedestrian precinct with children’s performers, Santa’s sleigh ride, markets and an outdoor screening of The Grinch.",
+    "sessions": [
+      {
+        "date": "2026-12-12",
+        "startAt": "2026-12-12T12:00:00+11:00",
+        "endAt": "2026-12-12T22:00:00+11:00",
+        "time": "Noon–10pm; Santa’s sleigh ride 2pm",
+        "venue": "Crown Street, between Cleveland and Foveaux streets",
+        "address": "Crown Street, between Cleveland Street and Foveaux Street, Surry Hills NSW 2010",
+        "sourceUrl": "https://whatson.cityofsydney.nsw.gov.au/events/surry-hills-christmas-fair",
+        "endAtEstimated": false
+      }
+    ],
+    "publishAt": "2026-12-07T21:29:03+11:00"
   }
 ]
