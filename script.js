@@ -7,7 +7,7 @@ async function loadActivities() {
   // The current week's approved release is the source of truth.
   // Do not silently show an obsolete week's Editor's Choice if it fails.
   try {
-    const res = await fetch('/week-2026-11-30-approved.json?v=20261130-release-1', {cache: 'no-store'});
+    const res = await fetch('/week-2026-12-07-approved.json?v=20261207-6d6b96d9bb', {cache: 'no-store'});
     if (!res.ok) throw new Error('Weekly release unavailable: ' + res.status);
     const weekly = await res.json();
     if (!Array.isArray(weekly) || !weekly.length || weekly.some(a => !a.id || !a.seoSlug || !a.startAt || !a.endAt)) throw new Error('Invalid weekly release');
@@ -184,7 +184,7 @@ function renderCards(list) {
     // Thumbnail: real image if available, else gradient + emoji
     let thumbContent;
     if (act.imageUrl && act.imageUrl.trim() !== "") {
-      thumbContent = `<img src="${escapeHtml(act.imageUrl)}" alt="${escapeHtml(act.imageCredit || act.title)}" loading="lazy" style="width:100%;height:100%;object-fit:${act.imageFit === 'contain' ? 'contain' : 'cover'};" onerror="this.hidden=true;this.nextElementSibling.hidden=false" /><span hidden style="padding:20px;font-size:14px;color:#9b1745">Organiser image unavailable</span>`;
+      thumbContent = `<img src="${escapeHtml(act.imageUrl)}" alt="${escapeHtml(act.imageAlt || act.title)}" loading="lazy" style="width:100%;height:100%;object-fit:${act.imageFit === 'contain' ? 'contain' : 'cover'};" onerror="this.hidden=true;this.nextElementSibling.hidden=false" /><span hidden style="padding:20px;font-size:14px;color:#9b1745">Organiser image unavailable</span>`;
     } else {
       thumbContent = `<span style="font-size:4rem;">${tagsEmoji(act.tags)}</span>`;
     }
@@ -314,9 +314,11 @@ function applyFilters() {
     const areas = [act.neighborhood, ...(Array.isArray(act.areas) ? act.areas : [])].map(normalizeArea);
     if (areas.includes(selected)) return true;
     if (selected === 'north shore') return areas.some(a => a === 'lower north shore' || a === 'upper north shore');
-    const location = `${act.venue || ''} ${act.address || ''}`.toLowerCase();
-    if (selected === 'darling harbour') return /\bdarling harbour\b/.test(location);
-    if (selected === 'sutherland shire') return /\b(kirrawee|gymea)\b/.test(location);
+    // Match named precincts from canonical location facts, never reused review IDs.
+    const location = `${act.suburb || ''} ${act.venue || ''} ${act.address || ''}`.toLowerCase();
+    if (selected === 'darling harbour') return /\b(darling harbour|darling quarter|cockle bay)\b/.test(location);
+    if (selected === 'the rocks') return /\bthe rocks\b/.test(location);
+    if (selected === 'sutherland shire') return /\b(sutherland shire|kirrawee|gymea)\b/.test(location);
     return false;
   };
   const dayNames = ['Sunday','Monday','Tuesday','Wednesday','Thursday','Friday','Saturday'];
