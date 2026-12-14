@@ -7,7 +7,7 @@ async function loadActivities() {
   // The current week's approved release is the source of truth.
   // Do not silently show an obsolete week's Editor's Choice if it fails.
   try {
-    const res = await fetch('/week-2026-12-07-approved.json?v=20261207-7da808a80d', {cache: 'no-store'});
+    const res = await fetch('/week-2026-12-14-approved.json?v=20261214-b31baa228d', {cache: 'no-store'});
     if (!res.ok) throw new Error('Weekly release unavailable: ' + res.status);
     const weekly = await res.json();
     if (!Array.isArray(weekly) || !weekly.length || weekly.some(a => !a.id || !a.seoSlug || !a.startAt || !a.endAt)) throw new Error('Invalid weekly release');
@@ -359,7 +359,9 @@ function applyFilters() {
     const selectedAge = normalizeAge(age);
     const familyEvent = act.familyAgeGuidance === true || ages.some(a => String(a).toLowerCase() === 'families');
     const ageMatch = !age || familyEvent || ages.some(a => normalizeAge(a) === 'all' || normalizeAge(a) === selectedAge);
-    const areaMatch = matchesArea(act);
+    const areaMatch = act.sessions?.some(s=>s.area) && neighborhood
+      ? act.sessions.some(s=>s.area===neighborhood && Date.parse(s.endAt)>=now && (!days.length||days.includes(dayForDate(s.date))))
+      : matchesArea(act);
     const dayMatch = days.length === 0 || days.some(d => activeDays(act).includes(d));
     return ageMatch && areaMatch && dayMatch;
   });
@@ -473,3 +475,4 @@ loadActivities();
     });
   });
 }());
+
